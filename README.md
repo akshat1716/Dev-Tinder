@@ -1,4 +1,4 @@
-# 💘 devTinder Backend
+# 💘 DevTinder Backend
 
 This is the **backend API** for [devTinder](#), a Tinder-like platform that helps developers connect based on skills, interests, and collaboration goals.
 
