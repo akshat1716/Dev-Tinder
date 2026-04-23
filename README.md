@@ -5,7 +5,7 @@ This is the **backend API** for [devTinder](#), a Tinder-like platform that help
 Built with **Node.js**, **Express.js**, and **MongoDB**, this backend powers the core functionality of devTinder, including authentication, profile management, connection requests, and validation.
 
 > 📦 The **frontend** is hosted in a separate repository.  
-> 👉 [https://github.com/carti0459/devTinder-web-Frontend](#)  
+> 👉 [https://github.com/akshat1716/Dev-Tinder-Frontend](#)  
 
 ---
 
